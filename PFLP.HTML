@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PFLP - Product For Low Price</title>
+    <!-- Business Theme CSS (Bootstrap) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root { --primary-color: #2c3e50; --accent-color: #e67e22; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .navbar { background-color: var(--primary-color); }
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1350&q=80'); 
+                color: white; padding: 100px 0; text-align: center; }
+        .product-card { border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: 0.3s; margin-bottom: 30px; }
+        .product-card:hover { transform: translateY(-5px); }
+        .btn-buy { background-color: var(--accent-color); color: white; border-radius: 20px; }
+        .btn-buy:hover { background-color: #d35400; color: white; }
+        footer { background: var(--primary-color); color: white; padding: 40px 0; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">PFLP</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#products">Top Deals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About PFLP</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Product For Low Price</h1>
+            <p class="lead">Curating the best professional tools and products at the lowest market rates.</p>
+            <a href="#products" class="btn btn-lg btn-warning">Browse Deals</a>
+        </div>
+    </header>
+
+    <!-- Product Section -->
+    <section id="products" class="container my-5">
+        <h2 class="text-center mb-5 fw-bold">Featured Low Price Products</h2>
+        <div class="row">
+            
+            <!-- PRODUCT START (Copy this block for more products) -->
+            <div class="col-md-4">
+                <div class="card product-card">
+                    <img src="https://m.media-amazon.com/images/I/71vFKBpKakL._AC_SX679_.jpg" class="card-img-top" alt="Product Name">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Professional Wireless Mouse</h5>
+                        <p class="card-text text-muted">High-precision ergonomic mouse for business use.</p>
+                        <h4 class="text-success mb-3">$19.99</h4>
+                        <!-- Replace the # with your Amazon Affiliate Link -->
+                        <a href="YOUR_AMAZON_LINK_HERE" class="btn btn-buy px-4">Buy on Amazon</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PRODUCT END -->
+
+            <!-- Add more product blocks here -->
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">© 2024 PFLP (Product For Low Price). All rights reserved.</p>
+            <small>As an Amazon Associate, PFLP earns from qualifying purchases.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
